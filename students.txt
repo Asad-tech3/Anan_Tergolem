@@ -1,0 +1,5 @@
+Ashraf, Asadi, ashraf.asadi@e.braude.ac.il, Automata and Computability, https://ashrfasadi.com
+Asad, Rezek, assad.rezek@e.braude.ac.il, Web Computability, https://example.com
+Aya, Mohammed, Aya.mohamed@e.braude.ac.il, Web Computability, https://example.com
+Nora, Abood, Nora.Abood@e.braude.ac.il, Web Computability, https://example.com
+Marian, Sayegh, Marian.Sayegh@e.braude.ac.il, Web Computability, https://example.com
